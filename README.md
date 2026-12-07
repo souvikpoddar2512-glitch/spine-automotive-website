@@ -4,7 +4,7 @@ Official corporate website for **Spine Automotive Private Limited** (CIN: `U2920
 
 - **Location**: NS-39, Phase-1, Adityapur Industrial Area, Seraikela-Kharsawan, Jharkhand – 831013, India
 - **Industry**: Manufacture of motor vehicles, trailers and semi-trailers
-- **Official Contact**: [spineautomotive2025@gmail.com](mailto:spineautomotive2025@gmail.com) | +91 7870915591
+- **Official Contact**: [spineautomotive2025@gmail.com](mailto:spineautomotive2025@gmail.com) | +91 9955495538
 
 ---
 

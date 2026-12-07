@@ -201,14 +201,14 @@
           contactForm.reset();
         } else {
           showStatus(
-            result.message || 'Submission failed. Please email us directly at spineautomotive2025@gmail.com or call +91 7870915591.',
+            result.message || 'Submission failed. Please email us directly at spineautomotive2025@gmail.com or call +91 9955495538.',
             'error'
           );
         }
       } catch (err) {
         console.error('Submission network error:', err);
         showStatus(
-          'Network connection error. Please email us directly at spineautomotive2025@gmail.com or reach us on WhatsApp at +91 7870915591.',
+          'Network connection error. Please email us directly at spineautomotive2025@gmail.com or reach us on WhatsApp at +91 9955495538.',
           'error'
         );
       } finally {
